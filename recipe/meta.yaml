@@ -3,7 +3,7 @@
 
 package:
   name: r-rxode2ll
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1489c45363c8dc43f7fd89b9512c8258942bbec8b4d5b149d1592c722609bcfe
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
